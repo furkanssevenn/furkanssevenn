@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/furkan-player-card.svg" alt="Furkan: software developer and student. Python, PyQt5, SQLite, machine learning, web and Figma." width="100%">
+</p>
+
 # Hi, I'm Furkan
 
 Student developer building desktop apps with **Python**, **PyQt5** and **SQLite**, and starting out with machine learning.
